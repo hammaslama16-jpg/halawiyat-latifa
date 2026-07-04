@@ -14,7 +14,7 @@ export const siteConfig = {
   
   // Address - update with your real address
   address: {
-    ar: "سوسة، القلعة الكبرى، روج المطاوجل",
+    ar: "سوسة، القلعة الكبرى، شارع المتجول",
     fr: "Sousse, Kalaa Kebira, Rue El Metjawel",
     en: "Sousse, Kalaa Kebira, Rue El Metjawel"
   },
