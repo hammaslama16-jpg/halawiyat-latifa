@@ -1,0 +1,51 @@
+{
+  "siteName": "Halwiyat Latifa",
+  "nav": {
+    "home": "Home",
+    "wedding": "Wedding Orders",
+    "coffee": "Coffee Treats",
+    "order": "Order Now"
+  },
+  "hero": {
+    "title": "Authentic Tunisian Pastries",
+    "subtitle": "We craft happiness with ancestral flavors",
+    "description": "Every piece tells a story... Of our grandmothers, the aromas of Tunisian kitchens, and the sweetness of celebrations.",
+    "cta": "Discover Our Collections"
+  },
+  "about": {
+    "title": "About Halwiyat Latifa",
+    "description": "In the heart of Tunisia, we carry forward a centuries-old tradition of artisanal pastry-making. Every product from our kitchen bears the mark of authenticity, crafted by expert hands with carefully selected natural ingredients. From the crunch of kaâk warka to the sweetness of baklawa, we offer you a heritage that the heart tastes before the tongue."
+  },
+  "categories": {
+    "title": "Our Collections",
+    "wedding": {
+      "title": "Wedding Orders",
+      "description": "Premium collections for grand occasions and weddings"
+    },
+    "coffee": {
+      "title": "Coffee Treats",
+      "description": "Daily pastries to accompany your morning coffee"
+    }
+  },
+  "product": {
+    "price": "DT",
+    "order": "Order Now",
+    "orderAria": "Order {name} via WhatsApp"
+  },
+  "whatsapp": {
+    "message": "Hello, I would like to order: {name}"
+  },
+  "footer": {
+    "contact": "Contact Us",
+    "phone": "Phone",
+    "address": "Address",
+    "rights": "All rights reserved to Halwiyat Latifa"
+  },
+  "language": {
+    "ar": "العربية",
+    "fr": "Français",
+    "en": "English"
+  },
+  "dir": "ltr",
+  "lang": "en"
+}

@@ -1,0 +1,51 @@
+{
+  "siteName": "Halwiyat Latifa",
+  "nav": {
+    "home": "Accueil",
+    "wedding": "Commandes Mariage",
+    "coffee": "Douceurs Café",
+    "order": "Commander"
+  },
+  "hero": {
+    "title": "Pâtisserie Tunisienne Authentique",
+    "subtitle": "Nous façonnons le bonheur aux saveurs d'antan",
+    "description": "Chaque pièce raconte une histoire... Celle de nos grands-mères, des parfums de la cuisine tunisienne, et de la douceur des célébrations.",
+    "cta": "Découvrir nos créations"
+  },
+  "about": {
+    "title": "À propos de Halwiyat Latifa",
+    "description": "Au cœur de la Tunisie, nous perpétuons une tradition séculaire de pâtisserie artisanale. Chaque produit sortant de notre atelier porte l'empreinte de l'authenticité, façonné par des mains expertes avec des ingrédients naturels soigneusement sélectionnés. Du croquant de la kaâk warka à la douceur de la baklawa, nous vous offrons un patrimoine que le cœur goûte avant la langue."
+  },
+  "categories": {
+    "title": "Nos Collections",
+    "wedding": {
+      "title": "Commandes Mariage",
+      "description": "Collections prestigieuses pour les grandes occasions et mariages"
+    },
+    "coffee": {
+      "title": "Douceurs Café",
+      "description": "Pâtisseries quotidiennes pour accompagner votre café matinal"
+    }
+  },
+  "product": {
+    "price": "DT",
+    "order": "Commander",
+    "orderAria": "Commander {name} via WhatsApp"
+  },
+  "whatsapp": {
+    "message": "Bonjour, je voudrais commander : {name}"
+  },
+  "footer": {
+    "contact": "Contactez-nous",
+    "phone": "Téléphone",
+    "address": "Adresse",
+    "rights": "Tous droits réservés à Halwiyat Latifa"
+  },
+  "language": {
+    "ar": "العربية",
+    "fr": "Français",
+    "en": "English"
+  },
+  "dir": "ltr",
+  "lang": "fr"
+}
